@@ -2,6 +2,10 @@
 
 A pure black Zed theme based on my [AMOLED GitHub theme for VS Code](https://marketplace.visualstudio.com/items?itemName=T3M1N4L.amoled-github).
 
+<p align="center">
+  <img src="assets/zed-rust-preview.png" alt="AMOLED GitHub theme in Zed showing a Rust observatory demo" width="960">
+</p>
+
 ## Install on macOS or Linux
 
 From this repository's root:
