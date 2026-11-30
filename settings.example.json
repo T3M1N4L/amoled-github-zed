@@ -1,5 +1,8 @@
 {
   "icon_theme": "Colored Zed Icons Theme Dark",
+  "agent": {
+    "dock": "right"
+  },
   "project_panel": {
     "dock": "left",
     "auto_fold_dirs": false

@@ -1,6 +1,6 @@
 # AMOLED GitHub for Zed
 
-A pure-black Zed theme based on my [AMOLED GitHub theme for VS Code](https://marketplace.visualstudio.com/items?itemName=T3M1N4L.amoled-github). It includes editor syntax highlighting, workbench colors, and an integrated terminal palette.
+A pure black Zed theme based on my [AMOLED GitHub theme for VS Code](https://marketplace.visualstudio.com/items?itemName=T3M1N4L.amoled-github).
 
 ## Install on macOS or Linux
 
